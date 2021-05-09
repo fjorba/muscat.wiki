@@ -1,4 +1,4 @@
-h1. How to use our own Marc tags in Muscat
+h1. Record types, document types, authorities, fields and relations in Muscat
 
 _This page is a draft of the documentation I'm writing for being included upstream._
 
